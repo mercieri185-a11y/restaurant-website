@@ -1,0 +1,44 @@
+body{
+  margin:0;
+  font-family:Arial;
+  direction: rtl;
+}
+
+header{
+  background:black;
+  color:white;
+
+  padding:20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+  margin:10px;
+}
+
+.hero{
+  height:90vh;
+
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+
+  background:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836');
+  background-size:cover;
+
+  color:white;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  background:orange;
+  font-size:18px;
+  cursor:pointer;
+}
